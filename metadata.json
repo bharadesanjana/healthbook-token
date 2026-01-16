@@ -1,0 +1,4 @@
+{
+  "name": "HealthBook Token",
+  "description": "A smart hospital queue management system allowing patients to book tokens and track wait times, and staff to manage patient flow."
+}
